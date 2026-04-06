@@ -1,6 +1,12 @@
 Welcome to the Embedded-System-Design-Group6 wiki!
 
+Wokwi Project
+
+* https://wokwi.com/projects/460578149633035265
+
 Code
+
+
 
 Inspiration:
 
